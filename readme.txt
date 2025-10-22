@@ -1,10 +1,10 @@
 === BlogBD ===
 Contributors: mehrazmorshed
 Tags: one-column, two-columns, right-sidebar, flexible-header, custom-colors, custom-logo, custom-menu, editor-style, featured-images, footer-widgets, theme-options, translation-ready, blog, entertainment, full-width-template, post-formats, rtl-language-support, threaded-comments, blog-theme, classic, classic-theme, clean, clean-theme
-Requires at least: 4.4
-Tested up to: 6.6
-Stable tag: 1.2
-Requires PHP: 7.0
+Requires at least: 6.0
+Tested up to: 6.9
+Stable tag: 1.3
+Requires PHP: 7.4
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -43,13 +43,13 @@ Yes, BlogBD is translation-ready. You can use any translation plugin like Loco T
 
 == Changelog ==
 
-= 1.0 =
-* Initial release of BlogBD.
+= v1.3.0 - 22 Oct 2025 =
+* Comment section improved
+* Hero Section pattern improved
 
 == Credits ==
 * Based on Underscores (http://underscores.me), (C) 2012-2024 Automattic, Inc.
 * Font Awesome by Fonticons, Inc. - https://fontawesome.com/
-* Images used in the demo are from Unsplash and are not included in the theme.
 
 == License ==
 BlogBD is licensed under the GNU General Public License v2.0 or later. See the LICENSE file for more details.
